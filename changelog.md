@@ -1,3 +1,13 @@
+# Changelog 06/12/2026
+- audio: Dropped audio spatial properties
+- Adress avpud denials
+- Build vbmeta image with --set_hashtree_disabled_flag
+- Link Audio HAL against stock libalsautils
+- proprietary-files: Add libOemcrypto_Hal
+- Build libmtkfmjni and FMRadio
+- Update Yuuka Prebuilt Kernel
+- Sync Dolby from tsaritsa-prjkt
+
 # Changelog 07/11/2026
 - Dropped dolby sepolicy
 - Build vndservicemanager
