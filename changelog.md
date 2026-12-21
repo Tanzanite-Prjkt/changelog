@@ -1,3 +1,11 @@
+# Changelog 21/12/2026
+- Tune charging thermal curve and fast-charge thresholds
+- power: Drop TOUCH_ID from DISPLAY_INACTIVE ioctl args
+- Drop unused fastbootD bypass_lock_state soong config
+- rootdir: Fix flash_state chmod path and deduplicate thermal mkdirs
+- audio: Route USB audio through primary HAL
+- sync latest dolby from lunarisdolby
+
 # Changelog 06/12/2026
 - audio: Dropped audio spatial properties
 - Adress avpud denials
